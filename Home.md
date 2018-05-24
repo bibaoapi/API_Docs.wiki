@@ -1,1 +1,15 @@
-Welcome to the API_Docs wiki!
+# **WebSocket行情API**
+
+> #### 适用于对接币包网站的交易数据
+*  WebSocket API简介
+*  请求与订阅说明
+*  API Reference
+*  错误代码
+*  代码示例
+
+# **REST行情、交易API**
+
+> #### 暂未开通
+*  简介
+*  说明
+*  API Reference
