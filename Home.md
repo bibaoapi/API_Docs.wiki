@@ -3,7 +3,7 @@
 > #### 适用于对接币包网站的交易数据
 *  WebSocket API简介
 *  请求与订阅说明
-*  API Reference
+*  [ws_api_Reference1](ws_api_Reference)
 *  错误代码
 *  代码示例
 
