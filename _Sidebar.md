@@ -1,4 +1,4 @@
-### WebSocket行情API
+## WebSocket行情API 
 >适用于对接币包网站的交易数据
 * WebSocket API简介
 * 请求与订阅说明
@@ -6,8 +6,8 @@
 * 错误代码
 * 代码示例
 
-### REST行情、交易API
+## REST行情、交易API  
 >适用于对接币包网站的交易数据
 * 简介
 * 说明
-* [API Reference](rest_api_Reference)
+* [API Reference](rest_api_Reference) 
