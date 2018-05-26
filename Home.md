@@ -9,7 +9,7 @@
 
 # **REST行情、交易API**
 
-> #### 暂未开通
+> #### 适用于对接币包网站的交易数据
 *  简介
 *  说明
 * [API Reference](rest_api_Reference)
