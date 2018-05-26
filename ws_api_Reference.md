@@ -250,7 +250,7 @@ type 	true 	string 	Depth 类型 		step0, step1, step2, step3, step4, step5（�
 	"ts": 1527215568729
 }
 
-订阅 Trade Detail 数据 market.$symbol.trade.detail
+## 订阅 Trade Detail 数据 market.$symbol.trade.detail
 {
   "sub": "market.$symbol.trade.detail",
   "id": "自己定义,不做要求"
