@@ -1,5 +1,5 @@
-API Reference
-GET /vct-ws/api/bibi/KLine_req 获取K线数据
+# API Reference
+### GET /vct-ws/api/bibi/KLine_req 获取K线数据
 
 请求参数:
 
@@ -66,7 +66,7 @@ GET /vct-ws/api/bibi/KLine_req?symbol=btcusdt&resolution=1min
 }
 ```
 
-GET /vct-ws/api/bibi/tradeDepth_req获取 Market Depth 数据
+### GET /vct-ws/api/bibi/tradeDepth_req获取 Market Depth 数据
 
 请求参数:
 
@@ -74,3 +74,87 @@ GET /vct-ws/api/bibi/tradeDepth_req获取 Market Depth 数据
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |symbol     |true 	|string |交易对 	   | |btcusdt,bchusdt,ltcusdt...|
 
+响应数据:
+
+|参数名称|是否必须|数据类型|描述|取值范围|
+|:-:   |:-:     |:-:   |:-: |:-:| 
+|code  |true    |string|请求处理结果| 200:成功;300:参数异常;500:服务器异常;|
+
+说明:
+```
+    "asks": [
+          [卖1价,卖1量]
+          [卖2价,卖2量]
+     "bids": [
+          [买1价,买1量]
+          [买2价,买2量]
+```
+请求响应示例:
+GET /vct-ws/api/bibi/tradeDepth_req?symbol=btcusdt
+```
+{
+	"data": {
+		"asks": [
+			[7000.00000000000000000000, 2.20800000000000000000]
+		],
+		"bids": [
+			[7100.00000000000000000000, 0.01000000000000000000]
+		],
+		"version": "7140053113",
+		"ts": 1527219994815
+	},
+	"msg": "操作成功",
+	"code": "0000",
+	"err": ""
+}
+```
+### GET /vct-ws/api/bibi/tradeDetail_req获取 Market Detail数据
+
+请求参数:
+
+|参数名称    |是否必须 	|类型 	|描述 	   |默认值 	        |取值范围|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|symbol     |true 	|string |交易对 	   | |btcusdt,bchusdt,ltcusdt...|
+
+响应数据:
+
+|参数名称|是否必须|数据类型|描述|取值范围|
+|:-:   |:-:     |:-:   |:-: |:-:| 
+|code  |true    |string|请求处理结果| 200:成功;300:参数异常;500:服务器异常;|
+
+说明:
+```
+      "price":     成交价, 
+      "amount":    成交量,
+      "direction": 成交方向,
+      "tradeId":   成交ID,
+      "ts":        时间戳 
+```
+请求响应示例:
+GET /vct-ws/api/bibi/tradeDetail_req?symbol=btcusdt
+```
+{
+	"data": [{
+		"amount": 0.00100000,
+		"price": 7000.00000000000000000000,
+		"id": 1256,
+		"direction": "sell",
+		"ts": 1.527219345E12
+	}, {
+		"amount": 0.00100000,
+		"price": 7000.00000000000000000000,
+		"id": 1257,
+		"direction": "sell",
+		"ts": 1.526954597E12
+	}, {
+		"amount": 0.00100000,
+		"price": 0.80000000000000000000,
+		"id": 1295,
+		"direction": "sell",
+		"ts": 1.527131458E12
+	}],
+	"msg": "操作成功",
+	"code": "0000",
+	"err": ""
+}
+```
