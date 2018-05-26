@@ -1,0 +1,1 @@
+订阅 KLine 数据 market.$symbol.kline.$period
