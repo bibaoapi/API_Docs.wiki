@@ -1,4 +1,4 @@
-** WebSocket API Reference**
+# WebSocket API Reference 
 ## 订阅 KLine 数据 market.$symbol.kline.$period
 成功建立和 WebSocket API 的连接之后，向 Server 发送如下格式的数据来订阅数据：
  ``` 
@@ -7,9 +7,10 @@
   "id": "自己定义,不做要求"                
 }  
 ```
-|参数名称 	|是否必须  | 类型 |  描述    |默认值 |取值范围  
-|symbol  	|true 	  |string  |交易对  |	   |btcusdt,bchusdt,ltcusdt...... 
-|period         |true     |string  |K线周期 |	   |1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1mon
+|参数名称| 是否必须 | 类型 |描述 |默认值  |取值范围 |
+|:-:| :-:| :-:  | :-:|:-:|:-:|
+|symbol   |　true   |string  |交易对  |	   |btcusdt,bchusdt,ltcusdt...... |
+|period 　|  true   |string  |K线周期 |	   |1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1mon |
 
 正确订阅的例子  
 
@@ -91,11 +92,13 @@ tick 说明
        "id": "123456" 
 }
 ```
-|参数名称 	|是否必须  |类型 |  描述     |默认值 |取值范围 
-|symbol  	|true 	  |string  |交易对  |	   |btcusdt,bchusdt,ltcusdt...... 
-|period         |true     |string  |K线周期 |	   |1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1mon
-|from           |false    |long    |开始时间|       |例:1494478140
-|to             |false    |long    |结束时间|       |例:1494478440
+|参数名称 	|是否必须  |类型 |  描述     |默认值 |取值范围 |
+| :-:     | :-:     | :-:  | :-:     |:-:    |:-:      |
+|symbol  	|true 	  |string  |交易对  |	   |btcusdt,bchusdt,ltcusdt...... |
+|period         |true     |string  |K线周期 |	   |1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1mon |
+|from           |false    |long    |开始时间|       |例:1494478140 |
+|to             |false    |long    |结束时间|       |例:1494478440 |
+
 正确请求的例子
 正确请求
 ```
@@ -158,9 +161,10 @@ tick 说明
   "id":  "自己定义,不做要求"       
 }
 ```
-|参数名称|是否必须|类型 	|描述  |默认值 	 |取值范围
-|symbol |true 	 |string|交易对|	         |btcusdt,bchusdt,ltcusdt......
-|type 	|true 	 |string|Depth 类型|     |step0, step1, step2, step3, step4, step5（合并深度0-5）；step0时，不合并深度
+|参数名称|是否必须|类型 	|描述  |默认值 	 |取值范围 |
+| :-:     | :-:     | :-:  | :-:     |:-:    |:-: |
+|symbol |true 	 |string|交易对|	         |btcusdt,bchusdt,ltcusdt...... |
+|type 	|true 	 |string|Depth 类型|     |step0, step1, step2, step3, step4, step5（合并深度0-5）；step0时，不合并深度 |
                                          
 正确订阅的例子
 正确订阅
@@ -244,6 +248,11 @@ tick 说明
   "id": "自己定义,不做要求"
 }
 ```
+|参数名称|是否必须|类型 	|描述  |默认值 	 |取值范围 |
+| :-:     | :-:     | :-:  | :-:     |:-:    |:-: |
+|symbol |true 	 |string|交易对|	         |btcusdt,bchusdt,ltcusdt...... |
+|type 	|true 	 |string|Depth 类型|     |step0, step1, step2, step3, step4, step5（合并深度0-5）；step0时，不合并深度 |
+
 请求成功返回数据的例子：
 ```
  {
@@ -290,6 +299,10 @@ tick 说明
   "id": "自己定义,不做要求"
 }
 ```
+|参数名称|是否必须|类型 	|描述  |默认值 	 |取值范围 |
+| :-:     | :-:     | :-:  | :-:     |:-:    |:-: |
+|symbol |true 	 |string|交易对|	         |btcusdt,bchusdt,ltcusdt...... | 
+
 订阅成功返回数据的例子： 
 ```
  {
@@ -342,6 +355,10 @@ tick 说明
   "id": "自己定义,不做要求"
 }
 ```
+|参数名称|是否必须|类型 	|描述  |默认值 	 |取值范围 |
+| :-:     | :-:     | :-:  | :-:     |:-:    |:-: |
+|symbol |true 	 |string|交易对|	         |btcusdt,bchusdt,ltcusdt...... | 
+
 请求成功返回数据的例子： 
 ```
 {
