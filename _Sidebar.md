@@ -1,7 +1,7 @@
 ## WebSocket行情API 
 >适用于对接币包网站的交易数据
 * [WebSocket API简介](WS_introduction)
-* 请求与订阅说明
+* [请求与订阅说明](WS_request)
 * [API Reference](ws_api_Reference)
 * 错误代码
 * 代码示例
