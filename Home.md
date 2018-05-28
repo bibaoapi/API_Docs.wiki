@@ -1,5 +1,5 @@
 
-支持<strong>所有币包站交易中</strong>的交易对...<br><br>  
+支持<strong>所有币包站交易中</strong>的交易对<br><br>  
 
 # **WebSocket行情API**
 
