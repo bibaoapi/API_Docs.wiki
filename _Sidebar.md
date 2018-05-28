@@ -8,5 +8,5 @@
 ## REST行情、交易API  
 >适用于对接币包网站的交易数据
 * [简介](REST_introduction)
-* 说明
+* [说明](REST_request)
 * [API Reference](rest_api_Reference) 
