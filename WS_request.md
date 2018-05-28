@@ -3,23 +3,26 @@
 
 # 2. 心跳
 WebSocket API 支持双向心跳，无论是 Server 还是 Client 都可以发起 ping message，对方返回 pong message。
-
+```
 WebSocket Server 发送心跳：
-
+```
 {"ping": 18212558000}
 WebSocket Client 应该返回：
-
- {"pong": 18212558000}
+```
+{"pong": 18212558000}
+```
 注：返回的数据里面的 "pong" 的值为收到的 "ping" 的值 注：WebSocket Client 和 WebSocket Server 建立连接之后，WebSocket Server 每隔 5s（这个频率可能会变化） 会向 WebSocket Client 发起一次心跳，WebSocket Client 忽略心跳1次后，WebSocket Server 将会主动断开连接。
 
 WebSocket Client 发送心跳：
-
+```
 {"ping": 18212553000}
+```
 注：发送的 message 里面，"ping" 的值必须为 Long 类型 ;
 
 WebSocket Server 会返回：
-
+```
 {"pong": 18212553000}
+```
 注：返回的数据里面的 "pong" 的值为收到的 "ping" 的值
 
 # 3.topic 格式
@@ -38,10 +41,12 @@ WebSocket Server 会返回：
 请求数据，仅返回一次数据
 
 请求数据的格式
+```
 {
   "req": "topic to req",
   "id": "id generate by client"
 }
+```
 "req" 的值为 topic ，请参考 "3. topic格式" 的 topic 格式
 正确请求数据的例子
 ```
@@ -53,15 +58,18 @@ WebSocket Server 会返回：
 # 5. 订阅数据(sub/pub)
 订阅数据的格式
 成功建立和 WebSocket API 的连接之后，向 Server 发送如下格式的数据来订阅数据：
-
+```
 {
   "sub": "topic to sub",
   "id": "id generate by client"
 }
+```
 正确订阅的例子 
+```
 {
   "sub": "market.btcusdt.kline.1min",
   "id": "id1"
 }
+```
 "sub" 的值为 topic ，请参考 "3. topic格式" 的 topic 格式
  
