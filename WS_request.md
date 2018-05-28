@@ -3,10 +3,11 @@
 
 # 2. 心跳
 WebSocket API 支持双向心跳，无论是 Server 还是 Client 都可以发起 ping message，对方返回 pong message。
-```
+
 WebSocket Server 发送心跳：
 ```
 {"ping": 18212558000}
+```
 WebSocket Client 应该返回：
 ```
 {"pong": 18212558000}
@@ -34,7 +35,7 @@ WebSocket Server 会返回：
 |Market<br>Depth|market.$symbol.depth.$type	|$type 可选值：{ step0, step1, step2, step3, step4, step5 } （合并深度0-5）；step0时，不合并深度|
 |Trade Detail|market.$symbol.trade.detail|
 
-* $symbol 为币种，可选值： {ethbtc, ltcbtc, etcbtc, bchbtc......}
+* $symbol 为币种，可选值： {btcusdt,bchusdt,ltcusdt......}
 * 用户选择“合并深度”时，一定报价精度内的市场挂单将予以合并显示。合并深度仅改变显示方式，不改变实际成交价格。
 
 # 4. 请求数据(req/rep)
