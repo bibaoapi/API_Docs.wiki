@@ -13,5 +13,6 @@
 
 > #### 适用于对接币包网站的交易数据
 *  [简介](REST_introduction)
+*  [签名认证](REST_sign)
 *  [说明](REST_request)
 * [API Reference](rest_api_Reference)
