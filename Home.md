@@ -16,6 +16,6 @@
 *  [签名认证](REST_sign)
 *  [请求说明](REST_request)
 *  [API Reference](rest_api_Reference)
-*  [代码示例](https://github.com/bibaoapi/REST_Example.git)
+*  [代码示例]()
 
 
