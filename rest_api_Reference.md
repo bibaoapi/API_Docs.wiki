@@ -181,6 +181,46 @@ GET /vct-ws/api/bibi/dayHistory_req?symbol=btcusdt
   "err": ""
 }
 ```
-<h1><strong>公共API</strong></h1>
+<h1><strong>需要通过平台授权API</strong></h1>
+
+### GET vct-lh/api/coin/cointransaction 添加委托订单
+
+请求参数:
+
+|参数名称    |是否必须 	|类型 	|描述 	   |默认值 	        |取值范围|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| coin_name|true 	|string |交易货币名称| | |
+| quote_name|true 	|string |报价货币名称| | |
+| order_type|true 	|string |订单类型| |1买入，2卖出 |
+| price_style|true 	|string |买入类型| |1限价，2市价 |
+| coin_num|true 	|string |交易数量| | |
+| quote_num|true 	|string |报价金额（单价）| | |
+| token|true 	|string |token| | |
+| sign|true 	|string |签名| | |
+
+
+响应数据:
+
+|参数名称|是否必须|数据类型|描述|取值范围|
+|:-:   |:-:     |:-:   |:-: |:-:| 
+|code  |true    |string|请求结果编码（0000为成功，其余均为失败）| 0000:成功;500:服务器异常;其他code异常信息参考返回信息err|
+|data  |false   |string|请求结果（JSON格式字符串）| |
+|msg   |false   |string|请求成功返回信息| |
+|err   |false   |string|请求失败返回信息| |
+
+说明:
+```
+    
+```
+请求响应示例:
+GET /vct-lh/api/coin/cointransaction?coin_name=soc&quote_name=usdt&order_type=1&price_style=1&coin_num=0.001&quote_num=0.0310&token=XXXXXXXXX&sign=XXXXXXXX
+```
+{
+  "data": 1,
+  "msg": "委托成功，请耐心等待撮合！！",
+  "code": "0000",
+  "err": ""
+}
+```
 
 
