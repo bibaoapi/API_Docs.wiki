@@ -143,21 +143,7 @@ GET /vct-ws/api/bibi/tradeDetail_req?symbol=btcusdt
 	"code": "0000",
 	"err": ""
 }
-```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+``` 
 ### GET /vct-ws/api/bibi/tradeDetail_req 获取 Market Detail 24小时成交量数据
 
 请求参数:
