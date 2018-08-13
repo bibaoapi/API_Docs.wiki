@@ -282,7 +282,7 @@ GET /vct-lh/api/coin/coinorderback?order_id=1&token=XXXXXXXXX&sign=XXXXXXXX
 |price_style|true 	|string |买入类型|1限价，2市价 |
 |order_status|true 	|string |挂单状态 |1.委托挂单 2交易成交 3取消委托|
 |order_id   |false   |string||委托订单ID |
-|salenumber   |false   |string||总金额 |
+|salenumber   |false   |string||已交易数量 |
 |create_time   |false   |string||创建时间、挂单时间 |  
 
 请求响应示例:
@@ -358,15 +358,9 @@ GET /vct-lh/api/coin/coinorder?coin_name=soc&quote_name=usdt&order_status=3&orde
 |quote_type |false   |string |报价币种编号 | | 
 |quote_rate |false   |string |交易币种手续费率 | | 
 |quote_rate_num |false   |string |交易币种手续费 | |  
-|quote_unit |false   |string |报价币种单价 | | 
-|buy_user_id |false   |string |买家ID | |
-|buy_order_id |false   |string |委托买入订单ID | | 
-|sell_user_id |false   |string |卖家ID | | 
-|sell_order_id |false   |string |委托卖出订单ID | |
+|quote_unit |false   |string |报价币种单价 | |  
 |order_no |false   |string |订单号 | | 
-|order_id |false   |string |撮合订单ID | |
-|order_status |false   |string | | 1买入 2卖出 |  
-|is_delete |false   |string |是否删除 |0:否，1:是 | 
+|order_id |false   |string |撮合订单ID | | 
 |create_time |false   |string |创建时间 | | 
 
 请求响应示例:
@@ -381,19 +375,13 @@ GET /vct-lh/api/coin/orderDetail?order_type=1&order_id=180847&token=XXXXXXXXX&si
       "coin_rate": 0.001,
       "create_time": "2018-08-13 11:18:06",
       "coin_type": "1033",
-      "quote_type": "1006",
-      "sell_user_id": 11,
-      "is_delete": 0,
-      "buy_order_id": 180847,
-      "coin_rate_num": 0.001,
-      "order_status": "1",
+      "quote_type": "1006",    
+      "coin_rate_num": 0.001,      
       "coin_name": "ata",
       "quote_rate": 0.001,
       "quote_unit": 0.5,
-      "quote_rate_num": 0.0005,
-      "buy_user_id": 1,
-      "coin_num": 1,
-      "sell_order_id": 180848,
+      "quote_rate_num": 0.0005,      
+      "coin_num": 1,    
       "order_id": 87760
     }
   ],
