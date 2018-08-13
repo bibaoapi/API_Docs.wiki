@@ -411,12 +411,6 @@ tick 说明
 	"ts": 1527215568729
 }
 ```
-
-
-
-
-
-
 ## 请求 Market Detail 数据 market.$symbol.detail
 ```
 {
@@ -481,7 +475,7 @@ tick 说明
 ```
 {
     "id": "1534129361",
-    "subbed": "market.mgxtusdt.detail",
+    "subbed": "market.atausdt.detail",
     "status": "ok",
     "ts": 1534129561488
 }
@@ -523,23 +517,3 @@ tick 说明
 	"ts": 1527215568729
 }
 ```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
