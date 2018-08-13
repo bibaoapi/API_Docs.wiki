@@ -217,7 +217,7 @@ GET /vct-lh/api/coin/cointransaction?coin_name=soc&quote_name=usdt&order_type=1&
   "err": ""
 }
 ```
-### GET /vct-lh/api/coin/cointransaction 添加委托订单
+### GET /vct-lh/api/coin/coinorderback 取消委托订单
 
 请求参数:
 
@@ -246,7 +246,7 @@ GET /vct-lh/api/coin/coinorderback?order_id=1&token=XXXXXXXXX&sign=XXXXXXXX
   "err": ""
 }
 ```
-### GET  /vct-lh/api/coin/coinorder 添加委托订单
+### GET  /vct-lh/api/coin/coinorder 委托订单列表
 
 请求参数:
 
@@ -274,13 +274,13 @@ GET /vct-lh/api/coin/coinorderback?order_id=1&token=XXXXXXXXX&sign=XXXXXXXX
 |size   |true    |string|list长度| |
 |pageNum   |true    |string|第几页，从1开始| |
 |pageSize   |true    |string|每页条数| |
-| coin_name|true 	|string |交易货币名称| soc、mgxt...|
-| quote_name|true 	|string |报价货币名称| usdt、btc、eth、ht|
-| coin_num|true 	|string |交易数量| |
-| quote_num|true 	|string |报价金额（单价）| |
-| order_type|true 	|string |订单类型|1买入，2卖出 |
-| price_style|true 	|string |买入类型|1限价，2市价 |
-| order_status|true 	|string |挂单状态 |1.委托挂单 2交易成交 3取消委托|
+|coin_name|true 	|string |交易货币名称| soc、mgxt...|
+|quote_name|true 	|string |报价货币名称| usdt、btc、eth、ht|
+|coin_num|true 	|string |交易数量| |
+|quote_num|true 	|string |报价金额（单价）| |
+|order_type|true 	|string |订单类型|1买入，2卖出 |
+|price_style|true 	|string |买入类型|1限价，2市价 |
+|order_status|true 	|string |挂单状态 |1.委托挂单 2交易成交 3取消委托|
 |order_id   |false   |string||委托订单ID |
 |salenumber   |false   |string||总金额 |
 |create_time   |false   |string||创建时间、挂单时间 |  
@@ -329,7 +329,79 @@ GET /vct-lh/api/coin/coinorder?coin_name=soc&quote_name=usdt&order_status=3&orde
   "err": ""
 }
 ```
+### GET  /vct-lh/api/coin/coinorder 添加委托订单
 
+请求参数:
+
+|参数名称    |是否必须 	|类型 	|描述 	   |默认值 	        |取值范围|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|order_id   |false   |string| | |委托订单ID |
+|order_type|true    |string | |订单类型|1买入，2卖出 |
+|token |true 	|string |token| | |
+|sign |true 	|string |签名| | | 
+
+响应数据:
+
+|参数名称|是否必须|数据类型|描述|取值范围|
+|:-:   |:-:     |:-:   |:-: |:-:| 
+|code  |true    |string|请求结果编码（0000为成功，其余均为失败）| 0000:成功;500:服务器异常;其他code异常信息参考返回信息err|
+|data  |false   |string|请求结果（JSON格式字符串）| |
+|msg   |false   |string|请求成功返回信息| |
+|err   |false   |string|请求失败返回信息| |
+|coin_name|false   |string |交易货币名称| soc、mgxt...|  
+|coin_rate |false   |string |买入/卖出币种手续费率 | | 
+|coin_rate_num |false   |string |交易（买入/卖出）手续费 | | 
+|coin_type |false   |string |交易（买入/卖出）币种编号 | | 
+|coin_num |false   |string |交易（买入/卖出）数量 | |
+|quote_total |false   |string |报价币种总价（数） | | 
+|quote_name|false   |string |报价货币名称| usdt、btc、eth、ht|  
+|quote_type |false   |string |报价币种编号 | | 
+|quote_rate |false   |string |交易币种手续费率 | | 
+|quote_rate_num |false   |string |交易币种手续费 | |  
+|quote_unit |false   |string |报价币种单价 | | 
+|buy_user_id |false   |string |买家ID | |
+|buy_order_id |false   |string |委托买入订单ID | | 
+|sell_user_id |false   |string |卖家ID | | 
+|sell_order_id |false   |string |委托卖出订单ID | |
+|order_no |false   |string |订单号 | | 
+|order_id |false   |string |撮合订单ID | |
+|order_status |false   |string | | 1买入 2卖出 |  
+|is_delete |false   |string |是否删除 |0:否，1:是 | 
+|create_time |false   |string |创建时间 | | 
+
+请求响应示例:
+GET /vct-lh/api/coin/orderDetail?order_type=1&order_id=180847&token=XXXXXXXXX&sign=XXXXXXXX
+```
+{
+  "data": [
+    {
+      "order_no": "20180809111754HbtvYr7bD",
+      "quote_name": "usdt",
+      "quote_total": 0.5,
+      "coin_rate": 0.001,
+      "create_time": "2018-08-13 11:18:06",
+      "coin_type": "1033",
+      "quote_type": "1006",
+      "sell_user_id": 11,
+      "is_delete": 0,
+      "buy_order_id": 180847,
+      "coin_rate_num": 0.001,
+      "order_status": "1",
+      "coin_name": "ata",
+      "quote_rate": 0.001,
+      "quote_unit": 0.5,
+      "quote_rate_num": 0.0005,
+      "buy_user_id": 1,
+      "coin_num": 1,
+      "sell_order_id": 180848,
+      "order_id": 87760
+    }
+  ],
+  "msg": null,
+  "code": "0000",
+  "err": ""
+}
+```
 
 
 
