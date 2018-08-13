@@ -7,7 +7,7 @@
 *  [WebSocket API简介](WS_introduction)
 *  [请求与订阅说明](WS_request)
 *  [API Reference](ws_api_Reference) 
-*  [代码示例] [JS](https://github.com/bibaoapi/WS_Example.git)
+*  代码示例 [JS](https://github.com/bibaoapi/WS_Example.git)
 
 # **REST行情、交易API**
 
@@ -16,6 +16,6 @@
 *  [签名认证](REST_sign)
 *  [请求说明](REST_request)
 *  [API Reference](rest_api_Reference)
-*  [代码示例] [JAVA](https://github.com/bibaoapi/Sign_Example)
+*  代码示例 [JAVA](https://github.com/bibaoapi/Sign_Example)
 
 
