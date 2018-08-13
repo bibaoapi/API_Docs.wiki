@@ -411,3 +411,135 @@ tick 说明
 	"ts": 1527215568729
 }
 ```
+
+
+
+
+
+
+## 请求 Market Detail 数据 market.$symbol.detail
+```
+{
+  "req": "market.$symbol.detail",
+  "id": "自己定义,不做要求"
+}
+```
+|参数名称|是否必须|类型 	|描述  |默认值 	 |取值范围 |
+| :-:     | :-:     | :-:  | :-:     |:-:    |:-: |
+|symbol |true 	 |string|交易对|	         |btcusdt,bchusdt,ltcusdt...... | 
+
+请求成功返回数据的例子：
+```
+ {
+    "data": {
+        "high": "0.02500000000000000000",
+        "amount": "2998.00000000",
+        "vol": "58.6868200000000000000000000000",
+        "low": "0.01914200000000000000",
+        "count": "10",
+        "id": 17917347863,
+        "version": 17917347863,
+        "close": "0.02500000000000000000",
+        "open": "0.01914200000000000000"
+    },
+    "id": "1534128943",
+    "rep": "market.mgxtusdt.detail",
+    "status": "ok"
+}
+```
+错误请求的例子:
+```
+错误1:
+{
+	"err-msg": "invalid symbol btcusdt",
+	"err-code": "bad-request",
+	"id": "123456",
+	"status": "error",
+	"ts": 1527215495328
+}
+错误2:
+{
+	"err-msg": "req with invalid topic1market.btcusdt.kline.1min",
+	"err-code": "bad-request",
+	"id": "123456",
+	"status": "error",
+	"ts": 1527215568729
+}
+```
+## 订阅  Market Detail 数据 market.$symbol.detail
+```
+{
+  "sub": "market.$symbol.detail",
+  "id": "自己定义,不做要求"
+}
+```
+|参数名称|是否必须|类型 	|描述  |默认值 	 |取值范围 |
+| :-:     | :-:     | :-:  | :-:     |:-:    |:-: |
+|symbol |true 	 |string|交易对|	         |btcusdt,bchusdt,ltcusdt...... | 
+
+订阅成功返回数据的例子： 
+```
+{
+    "id": "1534129361",
+    "subbed": "market.mgxtusdt.detail",
+    "status": "ok",
+    "ts": 1534129561488
+}
+```
+之后每当 有更新时，client 会收到数据，例子:
+``` 
+{
+    "ch": "market.atausdt.detail",
+    "tick": {
+        "high": 0.5583,
+        "amount": 0,
+        "vol": 0,
+        "low": 0.5583,
+        "count": 0,
+        "id": 15112885229,
+        "version": 15112885229,
+        "close": 0.5583,
+        "open": 0.5583
+    },
+    "ts": 1534130287
+}
+```
+错误订阅的例子:
+```
+错误1:
+{
+	"err-msg": "invalid symbol btcusdt",
+	"err-code": "bad-request",
+	"id": "123456",
+	"status": "error",
+	"ts": 1527215495328
+}
+错误2:
+{
+	"err-msg": "req with invalid topic1market.btcusdt.kline.1min",
+	"err-code": "bad-request",
+	"id": "123456",
+	"status": "error",
+	"ts": 1527215568729
+}
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
