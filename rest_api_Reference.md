@@ -144,3 +144,54 @@ GET /vct-ws/api/bibi/tradeDetail_req?symbol=btcusdt
 	"err": ""
 }
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### GET /vct-ws/api/bibi/tradeDetail_req 获取 Market Detail 24小时成交量数据
+
+请求参数:
+
+|参数名称    |是否必须 	|类型 	|描述 	   |默认值 	        |取值范围|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|symbol     |true 	|string |交易对 	   | |btcusdt,bchusdt,ltcusdt...|
+
+响应数据:
+
+|参数名称|是否必须|数据类型|描述|取值范围|
+|:-:   |:-:     |:-:   |:-: |:-:| 
+|code  |true    |string|请求处理结果| 200:成功;300:参数异常;500:服务器异常;|
+ 
+请求响应示例:
+GET /vct-ws/api/bibi/dayHistory_req?symbol=btcusdt
+```
+{
+  "data": {
+    "high": "6345.10000000000000000000",
+    "amount": "0.01570000",
+    "vol": "99.6180700000000000000000000000",
+    "low": "6345.10000000000000000000",
+    "count": "1",
+    "id": 11013573805,
+    "version": 11013573805,
+    "close": "6345.10000000000000000000",
+    "open": "6345.10000000000000000000"
+  },
+  "msg": "操作成功",
+  "code": "0000",
+  "err": ""
+}
+```
+
+
+
