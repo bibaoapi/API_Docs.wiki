@@ -1,10 +1,6 @@
 # API Reference
-<h1>
-<strong>
-公共API
-</strong>
-</h1>
 
+<h1><strong>公共API</strong></h1>
 
 ### GET /vct-ws/api/bibi/KLine_req 获取K线数据
 
@@ -185,6 +181,6 @@ GET /vct-ws/api/bibi/dayHistory_req?symbol=btcusdt
   "err": ""
 }
 ```
-
+<h1><strong>公共API</strong></h1>
 
 
