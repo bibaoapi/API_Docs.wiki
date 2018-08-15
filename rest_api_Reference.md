@@ -385,7 +385,7 @@ GET /vct-lh/api/coin/orderDetail?order_type=1&order_id=180847&token=XXXXXXXXX&si
       "order_id": 87760
     }
   ],
-  "msg": null,
+  "msg": "操作成功",
   "code": "0000",
   "err": ""
 }
