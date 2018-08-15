@@ -324,7 +324,7 @@ GET /vct-lh/api/coin/coinorder?coin_name=soc&quote_name=usdt&order_status=3&orde
       }
     ]
   },
-  "msg": null,
+  "msg": "操作成功",
   "code": "0000",
   "err": ""
 }
