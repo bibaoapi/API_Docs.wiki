@@ -391,6 +391,64 @@ GET /vct-lh/api/coin/orderDetail?order_type=1&order_id=180847&token=XXXXXXXXX&si
 }
 ```
 
+### GET  /vct-lh/api/coin/findSymbolInfo 获取交易对的信息
+
+请求参数:
+
+|参数名称    |是否必须 	|类型 	|描述 	   |默认值 	        |取值范围|
+|:-:|:-:|:-:|:-:|:-:|:-:| 
+|token |true 	|string |token| | |
+|sign |true 	|string |签名| | | 
+
+响应数据:
+
+|参数名称|是否必须|数据类型|描述|取值范围|
+|:-:   |:-:     |:-:   |:-: |:-:| 
+|code  |true    |string|请求结果编码（0000为成功，其余均为失败）| 0000:成功;500:服务器异常;其他code异常信息参考返回信息err|
+|data  |false   |string|请求结果（JSON格式字符串）| |
+|msg   |false   |string|请求成功返回信息| |
+|err   |false   |string|请求失败返回信息| |
+|coin_name|false   |string |交易货币名称| soc、mgxt...|   
+|coin_type |false   |string |交易（买入/卖出）币种编号 | |  
+|quote_name|false   |string |报价货币名称| usdt、btc、eth、ht|  
+|quote_type |false   |string |报价币种编号 | | 
+|symbol |false   |string |交易对 | |
+|num_decimals |false   |string |交易量需要保留的小数位数| |
+|price_decimal |false   |string |交易价格需要保留的小数位数 | |
+
+请求响应示例:
+GET /vct-lh/api/coin/findSymbolInfo?token=XXXXXXXXX&sign=XXXXXXXX
+```
+{
+  "data": [ 
+    {
+      "quote_name": "eth",
+      "symbol": "bcxeth",
+      "num_decimals": 4,
+      "coin_name": "bcx",
+      "price_decimal": 6,
+      "coin_type": 1086,
+      "quote_type": 1003
+    },
+    {
+      "quote_name": "eth",
+      "symbol": "bifieth",
+      "num_decimals": 4,
+      "coin_name": "bifi",
+      "price_decimal": 6,
+      "coin_type": 1087,
+      "quote_type": 1003
+    }
+    ......
+  ],
+  "msg": "获取数据成功",
+  "code": "0000",
+  "err": ""
+}
+```
+
+
+
 
 
 
