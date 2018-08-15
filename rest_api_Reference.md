@@ -329,7 +329,7 @@ GET /vct-lh/api/coin/coinorder?coin_name=soc&quote_name=usdt&order_status=3&orde
   "err": ""
 }
 ```
-### GET  /vct-lh/api/coin/coinorder 添加委托订单
+### GET  /vct-lh/api/coin/orderDetail 获取订单详情
 
 请求参数:
 
