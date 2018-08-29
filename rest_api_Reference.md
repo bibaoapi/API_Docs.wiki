@@ -10,8 +10,10 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |symbol     |true 	|string |交易对 	   | |btcusdt,bchusdt,ltcusdt...|
 |resolution |true 	|string |K线类型    | |1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1mon|
+
+<!-- 注释掉
 |from       |false 	|long   |开始时间[非必填] |	 |当前时间  |
-|to         |false 	|long   |结束时间[非必填] |        |         |
+|to         |false 	|long   |结束时间[非必填] |        |         | -->
 
 响应数据:
 
